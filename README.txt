@@ -4,7 +4,7 @@ Tags: order search, company name, order meta, tracking number, woocommerce
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 
@@ -118,6 +118,9 @@ WooCommerce answers alone. Four characters by default.
 1. The settings screen: which sources run, and which meta keys they look at.
 
 == Changelog ==
+
+= 1.1.4 =
+* Changed: the accent colour of the plugin's screens is now violet, #6d4cf9, with white text on it measured at 5.2:1. Green is kept for the success state only.
 
 = 1.1.3 =
 * Changed: the tag "woocommerce" is replaced by "order lookup". Every plugin of this family is a WooCommerce plugin, so that tag discriminated nothing, and the directory allows only five.
